@@ -1,65 +1,65 @@
 #EXTM3U
-#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: KOMPAS TV VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/kompastv.png" group-title="ASIA | INDONESIA VIP",IDS: KOMPAS TV VIP
+#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: KOMPAS TV VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/kompastv.png" group-title="ASIA | INDONESIA TV",IDS: KOMPAS TV VIP
 http://royaltv.world:25461/live/W4007/8206/110.ts
-#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: INEWS VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/inews.png" group-title="ASIA | INDONESIA VIP",IDS: INEWS VIP
+#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: INEWS VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/inews.png" group-title="ASIA | INDONESIA TV",IDS: INEWS VIP
 http://royaltv.world:25461/live/W4007/8206/99.ts
-#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: RCTI ID VIP" tvg-logo="" group-title="ASIA | INDONESIA VIP",IDS: RCTI ID VIP
+#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: RCTI ID VIP" tvg-logo="" group-title="ASIA | INDONESIA TV",IDS: RCTI ID VIP
 http://royaltv.world:25461/live/W4007/8206/100.ts
-#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: SCTV VIP" tvg-logo="" group-title="ASIA | INDONESIA VIP",IDS: SCTV VIP
+#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: SCTV VIP" tvg-logo="" group-title="ASIA | INDONESIA TV",IDS: SCTV VIP
 http://royaltv.world:25461/live/W4007/8206/101.ts
-#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: TRANS TV VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/transtv.png" group-title="ASIA | INDONESIA VIP",IDS: TRANS TV VIP
+#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: TRANS TV VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/transtv.png" group-title="ASIA | INDONESIA TV",IDS: TRANS TV VIP
 http://royaltv.world:25461/live/W4007/8206/102.ts
-#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: TRANS 7 VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/trans7id.png" group-title="ASIA | INDONESIA VIP",IDS: TRANS 7 VIP
+#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: TRANS 7 VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/trans7id.png" group-title="ASIA | INDONESIA TV",IDS: TRANS 7 VIP
 http://royaltv.world:25461/live/W4007/8206/103.ts
-#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: INDOSIAR VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/indosiar.png" group-title="ASIA | INDONESIA VIP",IDS: INDOSIAR VIP
+#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: INDOSIAR VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/indosiar.png" group-title="ASIA | INDONESIA TV",IDS: INDOSIAR VIP
 http://royaltv.world:25461/live/W4007/8206/105.ts
-#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: ANTV VIP" tvg-logo="" group-title="ASIA | INDONESIA VIP",IDS: ANTV VIP
+#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: ANTV VIP" tvg-logo="" group-title="ASIA | INDONESIA TV",IDS: ANTV VIP
 http://royaltv.world:25461/live/W4007/8206/106.ts
-#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: TV ONE VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/tvone.png" group-title="ASIA | INDONESIA VIP",IDS: TV ONE VIP
+#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: TV ONE VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/tvone.png" group-title="ASIA | INDONESIA TV",IDS: TV ONE VIP
 http://royaltv.world:25461/live/W4007/8206/107.ts
-#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: METRO TV VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/metrotv.png" group-title="ASIA | INDONESIA VIP",IDS: METRO TV VIP
+#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: METRO TV VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/metrotv.png" group-title="ASIA | INDONESIA TV",IDS: METRO TV VIP
 http://royaltv.world:25461/live/W4007/8206/108.ts
-#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: GTV VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/gtv.png" group-title="ASIA | INDONESIA VIP",IDS: GTV VIP
+#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: GTV VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/gtv.png" group-title="ASIA | INDONESIA TV",IDS: GTV VIP
 http://royaltv.world:25461/live/W4007/8206/109.ts
-#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: TVRI NASIONAL VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/tvri.png" group-title="ASIA | INDONESIA VIP",IDS: TVRI NASIONAL VIP
+#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: TVRI NASIONAL VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/tvri.png" group-title="ASIA | INDONESIA TV",IDS: TVRI NASIONAL VIP
 http://royaltv.world:25461/live/W4007/8206/112.ts
-#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA VIP",MD TV
+#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",MD TV
 http://royaltv.world:25461/live/W4007/8206/114.ts
-#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA VIP",Dhoho TV
+#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",Dhoho TV
 http://royaltv.world:25461/live/W4007/8206/120.ts
-#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA VIP",JTV
+#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",JTV
 http://royaltv.world:25461/live/W4007/8206/121.ts
-#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA VIP",TV9 NU
+#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",TV9 NU
 http://royaltv.world:25461/live/W4007/8206/124.ts
-#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA VIP",GARUDA TV
+#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",GARUDA TV
 http://royaltv.world:25461/live/W4007/8206/129.ts
-#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA VIP",CNN Indonesia
+#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",CNN Indonesia
 http://royaltv.world:25461/live/W4007/8206/139.ts
-#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA VIP",Makkah TV
+#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",Makkah TV
 http://royaltv.world:25461/live/W4007/8206/140.ts
-#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA VIP",Nusantaratv
+#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",Nusantaratv
 http://royaltv.world:25461/live/W4007/8206/117.ts
-#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: MNC SPORT VIP" tvg-logo="" group-title="ASIA | INDONESIA VIP",IDS: MNC TV
+#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: MNC SPORT VIP" tvg-logo="" group-title="ASIA | INDONESIA TV",IDS: MNC TV
 http://royaltv.world:25461/live/W4007/8206/23531.ts
-#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA VIP",Citra drama
+#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",Citra drama
 http://royaltv.world:25461/live/W4007/8206/23532.ts
-#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA VIP",Moji TV
+#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",Moji TV
 http://royaltv.world:25461/live/W4007/8206/23533.ts
-#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA VIP",DAAI TV
+#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",DAAI TV
 http://royaltv.world:25461/live/W4007/8206/23534.ts
-#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA VIP",Bandung TV
+#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",Bandung TV
 http://royaltv.world:25461/live/W4007/8206/23535.ts
-#EXTINF:0 tvg-id="rtvint" group-title="ASIA | INDONESIA VIP",RTV
+#EXTINF:0 tvg-id="rtvint" group-title="ASIA | INDONESIA TV",RTV
 http://royaltv.world:25461/live/W4007/8206/23536.ts
-#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA VIP",My Cinema Europe
+#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",My Cinema Europe
 http://royaltv.world:25461/live/W4007/8206/23537.ts
-#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA VIP",MQTV
+#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",MQTV
 http://royaltv.world:25461/live/W4007/8206/23538.ts
-#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA VIP",PONTV
+#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",PONTV
 http://royaltv.world:25461/live/W4007/8206/111.ts
-#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA VIP",Kawanua TV
+#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",Kawanua TV
 http://royaltv.world:25461/live/W4007/8206/181.ts
-#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA VIP",CNBC Indonesia
+#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",CNBC Indonesia
 http://royaltv.world:25461/live/W4007/8206/88816.ts
 
 ========================================INDONESIA MOVIE=====================================================
