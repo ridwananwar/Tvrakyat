@@ -5,7 +5,7 @@ http://royaltv.world:25461/live/W4007/8206/110.ts
 http://royaltv.world:25461/live/W4007/8206/99.ts
 #EXTINF:-1:-1 tvg-id="" tvg-name="IDS: RCTI ID VIP" tvg-logo=" https://go4.pw/INDONESIA/rcti.png" group-title="ASIA | INDONESIA TV",IDS: RCTI ID VIP
 http://royaltv.world:25461/live/W4007/8206/100.ts
-#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: SCTV VIP" tvg-logo="" group-title="ASIA | INDONESIA TV",IDS: SCTV VIP
+#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: SCTV VIP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/127dd049bd05a9d07b266c1d8883ca8b.png" group-title="ASIA | INDONESIA TV",IDS: SCTV VIP
 http://royaltv.world:25461/live/W4007/8206/101.ts
 #EXTINF:-1:-1 tvg-id="" tvg-name="IDS: TRANS TV VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/transtv.png" group-title="ASIA | INDONESIA TV",IDS: TRANS TV VIP
 http://royaltv.world:25461/live/W4007/8206/102.ts
@@ -13,7 +13,7 @@ http://royaltv.world:25461/live/W4007/8206/102.ts
 http://royaltv.world:25461/live/W4007/8206/103.ts
 #EXTINF:-1:-1 tvg-id="" tvg-name="IDS: INDOSIAR VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/indosiar.png" group-title="ASIA | INDONESIA TV",IDS: INDOSIAR VIP
 http://royaltv.world:25461/live/W4007/8206/105.ts
-#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: ANTV VIP" tvg-logo="" group-title="ASIA | INDONESIA TV",IDS: ANTV VIP
+#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: ANTV VIP" tvg-logo="https://go4.pw/INDONESIA/ANTV.png" group-title="ASIA | INDONESIA TV",IDS: ANTV VIP
 http://royaltv.world:25461/live/W4007/8206/106.ts
 #EXTINF:-1:-1 tvg-id="" tvg-name="IDS: TV ONE VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/tvone.png" group-title="ASIA | INDONESIA TV",IDS: TV ONE VIP
 http://royaltv.world:25461/live/W4007/8206/107.ts
@@ -23,7 +23,7 @@ http://royaltv.world:25461/live/W4007/8206/108.ts
 http://royaltv.world:25461/live/W4007/8206/109.ts
 #EXTINF:-1:-1 tvg-id="" tvg-name="IDS: TVRI NASIONAL VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/tvri.png" group-title="ASIA | INDONESIA TV",IDS: TVRI NASIONAL VIP
 http://royaltv.world:25461/live/W4007/8206/112.ts
-#EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",MD TV
+#EXTINF:-1:-1 tvg-id="" tvg-name="IDS: MOJI TV VIP" tvg-logo=" http://s3.i3ns.net:2052/portal/picon/2023-05/e7f70e39cc40ff59938530edbd768d4f.png" group-title="ASIA | INDONESIA TV",MD TV
 http://royaltv.world:25461/live/W4007/8206/114.ts
 #EXTINF:0 tvg-id="ext" group-title="ASIA | INDONESIA TV",Dhoho TV
 http://royaltv.world:25461/live/W4007/8206/120.ts
