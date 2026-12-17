@@ -1,366 +1,195 @@
 #EXTM3U
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID|  life
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1165831
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID|  Kompas TV
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1165830
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID|  JTV
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1165826
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID|  Berita Satu
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1165788
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID|  ANTV
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1165776
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID|  Animax
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1165775
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID|  Al Quran Al Kareem TV
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1165773
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID| Berita Satu TV ID
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/192250
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID| Digdaya TV ID
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/192245
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID| Foodie ID
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/192242
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID| Insan TV ID
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/192237
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID| Kompas TV ID
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/192232
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID| Padang TV ID
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/192221
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID| Sakti TV ID
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/192213
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID| Salam TV ID
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/192212
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID| Trans 7 ID
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/192207
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID| Trans TV ID
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/192206
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID| TVKU ID
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/192203
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID| TVKU TV ID
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/192202
-#EXTINF:-1 group-title="|IN| ✪ INDONESIA" tvg-logo="https://s3.eu-west-2.amazonaws.com/qmasters/flags/png/indonesia/flag-3d-round-250.png" ,|ID| TVRI Lampung ID
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/192200
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| ABC Australia HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163643
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| ASIAN FOOD NETWORK HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163653
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| ASTRO ARENA 2 HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163657
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| ASTRO ARENA HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163983
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| ASTRO ARENA HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163659
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| ASTRO AURA HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163662
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| ASTRO AWANI HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163971
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| ASTRO CRICKET HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163988
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| ASTRO OASIS HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163972
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| ASTRO Premier League 2 HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163683
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| ASTRO PREMIER HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163684
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| ASTRO RANIA FHD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163686
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| ASTRO RANIA HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163687
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| ASTRO SUPERSPORT 1 HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163985
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| ASTRO SUPERSPORT 2 HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163986
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| ASTRO SUPERSPORT UHD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163984
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| ASTRO VELLITHIRAI HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163696
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| AXN HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1164002
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| AXN HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163699
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Al-Hijrah HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163647
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Astro Awani HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163665
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Astro Ceria HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163671
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Astro Citra
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163672
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Astro Hua Hee Dai HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163678
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Astro Oasis HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163681
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Astro Tutor TV SMK HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163690
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| BBC Earth HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163702
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| BBC Lifestyle HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163705
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| BBC NEWS HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163979
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| BBC World News HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163708
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| BEIN SPORTS 2 HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163993
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| BEIN SPORTS 3 HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163994
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| BEIN SPORTS HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163992
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| BERNAMA
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163718
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| BLUE ANT EXTREME HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163980
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Bloomberg HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163721
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| CARTOON NETWORK HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163724
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| CBEEBIES HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163727
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| CCTV4 HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163976
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| CCTV4 HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163730
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| CELESTIAL MOVIES
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163732
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| CELESTIAL MOVIES HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1164000
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| CELESTIAL MOVIES HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163734
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| CINEMAX HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163740
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| CNA HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163743
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| CNBC Asia HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163746
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| CNN HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163978
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| CNN HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163749
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| COLORS HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1164001
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| COLORS HINDI HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163752
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| COLORS TAMIL HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163755
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| CRIME & INVESTIGATION HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163758
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Cbeebies
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1164007
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| DISCOVERY ASIA HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163765
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| DISCOVERY CHANNEL HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163768
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| DW English HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163776
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| FRANCE 24 English
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163783
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| FRANCE 24 English HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163784
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| GOLF CHANNEL HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163995
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Global Trekker HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163787
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Golf Channel HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163790
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| HARVEST TV ARABIA
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163981
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| HBO
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163791
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| HBO FAMILY
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163793
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| HBO FAMILY HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163795
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| HBO HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163799
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| HBO HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163798
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| HBO HITS
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163800
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| HBO HITS FHD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163801
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| HBO HITS HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163802
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| HGTV HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163805
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| HISTORY HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163808
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| HITS HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163811
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| HITS MOVIES HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163814
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| HITS Now HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163817
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Jazeera English HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163823
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| K PLUS HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163826
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| KBS WORLD HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163829
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| LIFETIME HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163835
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Moonbug Kids HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163844
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| NHK World Premium HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163856
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| NICK JR HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163859
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| NICKELEDEON
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163860
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| NICKELEDEON HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163862
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| PREMIER SPORTS HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163996
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Phoenix Chinese Channel HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163868
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Premier Sports HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163874
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| SONY MAX HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163982
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| SONY TEN 1
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163997
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| SPOTV 2 HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163884
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| SPOTV HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163886
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| SUN TV HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163904
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Sky News HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163880
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Star Vijay
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163890
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Star Vijay HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163892
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Sun Life HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163895
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Sun Music HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163898
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Sun News HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163901
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TLC HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163910
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TRAVEL CHANNEL HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1164003
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TUTOR TV SMK
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163911
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TUTOR TV SMK HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163913
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TV OKEY HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163916
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TV1 HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163919
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TV2 HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163922
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TV3
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163923
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TV9
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163924
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TV9 HD+
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163973
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TVB CLASSIC HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163927
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TVB Entertainment News HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163930
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TVB JADE HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163933
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TVB XING HE HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163936
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TVBS ASIA FHD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163938
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TVBS ASIA HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163939
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TVN HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163942
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TVN MOVIES HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163945
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| TVS Sarawak HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163948
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| W-Sport HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163951
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Zee Cinema
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163958
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| Zee Tamil HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163963
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| beIN Sports 2 HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163712
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| beIN Sports 3 HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163715
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,|MY| beIN Sports HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163717
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,||MY| COLORS TAMIL
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163964
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,||MY| COMEDY CENTRAL
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163965
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,||MY| FRANCE24
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163966
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,||MY| NICK JR HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163967
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,||MY| TV1 HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163969
-#EXTINF:-1 group-title="|MA| ✪ MALAYSIA" tvg-logo="https://country-tools.com/flags/cercle/153x153/my.png" ,||MY| TV2 HD
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/1163968
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH| TFC
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/33544
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|TFC 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287783
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|TFC ᴴᴰ
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287784
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|GMA Pinoy TV ᴴᴰ
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287826
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|GMA News TV ᴴᴰ
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287827
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|GMA News TV ᴴᴰ
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287828
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|GMA News
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287829
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|GMA Life TV ᴴᴰ 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287830
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|GMA Life 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287831
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|Travel 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287777
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|Thrill  
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287782
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|Tap Action Flix ᴴᴰ 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287791
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|Premier Sports ᴴᴰ 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287799
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|One News 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287807
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|MYX 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287814
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|Knowledge Channel 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287818
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|K-Plus 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287821
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|Fashion TV ᴴᴰ 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287834
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|Crime Investigation 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287840
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|Cinemo ᴴᴰ 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287845
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|Cinemo EMEA 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287847
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|Cinema One
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287850
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|Bloomberg 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287859
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|beIN Sports 2 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287861
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|Bein Sports 2 ᴴᴰ 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287862
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|beIN Sports 1 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287863
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|beIN Sports 1 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287864
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|Bein Sports 1 ᴴᴰ 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287865
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|BBC World News 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287866
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|Aniplus 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287873
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|Animax 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287875
-#EXTINF:-1 group-title="|PH| ✪ PHILIPINE" tvg-logo="https://thumbs.dreamstime.com/b/circle-vector-flag-philippines-isolated-checkerboard-transparent-background-311913174.jpg" ,|PH|ANC 
-http://portal4k.vip:80/Hamdoune1930/144wdib4y6/287878
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/bloomberg.png",IDS: BLOOMBERG VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34311
+#EXTINF:-1 group-title="INDONESIA VIP",IDS: NET. TV VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34321
+#EXTINF:-1 group-title="INDONESIA VIP",IDS: RCTI VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34322
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/transtv.png",IDS: TRANS TV VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34324
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/trans7id.png",IDS: TRANS 7 VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34325
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/mnctv.png",IDS: MNC TV VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34326
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/indosiar.png",IDS: INDOSIAR VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34327
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/tvri.png",IDS: TVRI NASIONAL VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34333
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/beritasatu.png",IDS: BERITASATU VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34334
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/inews.png",IDS: INEWS VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34335
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/animax.png",IDS: ANIMAX VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34336
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/celestialmovies.png",IDS: CELESTIAL MOVIES VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34342
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/thrill.png",IDS: THRILL VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34343
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/warnertv.png",IDS: WARNER TV VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34349
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/hbosignature.png",IDS: HBO SIGNATURE VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34353
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/cinemax.png",IDS: CINEMAX VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34355
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/tvn.png",IDS: TVN VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34356
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/hgtv.png",IDS: HGTV VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34357
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/sonyone.png",IDS: SONY ONE VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34358
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/natgeowild.png",IDS: NATGEO WILD VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34361
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/history.png",IDS: HISTORY VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34362
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/dw.png",IDS: DW VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34369
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/jaktv.png",IDS: JAKTV VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34370
+#EXTINF:-1 group-title="INDONESIA VIP",IDS: JTV VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34371
+#EXTINF:-1 group-title="INDONESIA VIP",IDS: NEWS ASIA VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34372
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/boomerang.png",IDS: BOOMERANG VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34377
+#EXTINF:-1 group-title="INDONESIA VIP",IDS: ABC AUSTRALIA VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34378
+#EXTINF:-1 group-title="INDONESIA VIP" tvg-logo="https://docdog.top/logo/countries/indonesia/cbeebies.png",IDS: CBEEBIES VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34386
+#EXTINF:-1 group-title="INDONESIA VIP",IDS: EWTN VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34390
+#EXTINF:-1 group-title="INDONESIA VIP",IDS: Galaxy Premium
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34426
+#EXTINF:-1 group-title="INDONESIA VIP",IDS: Galaxy HD
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34427
+#EXTINF:-1 group-title="INDONESIA VIP",IDS: CINEMA WORLD
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34428
+#EXTINF:-1 group-title="INDONESIA VIP",IDS: HBO
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34433
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/astrosupersport4.png",MY: ASTRO SUPERSPORT 4
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34531
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/astrosupersport5.png",MY: ASTRO SUPERSPORT 5
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34532
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/astrosupersport3.png",MY: ASTRO SUPERSPORT 3
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34533
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/tv.png",MY: TV 2
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34536
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://xplanetiptv.com/Logotv/countries/malaysia/astro-cricket-my.png",MY: ASTRO CITRA
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34538
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/hbohits.png",MY: HBO HITS
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34540
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/ASTROPRIMA.png",MY: ASTRO PRIMA
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34542
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/logoastroawani5.png",MY: ASTRO AWANI
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34574
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/BERNAMA NEWS.jpeg",MY: BERNAMA NEWS
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34575
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/cnn.png",MY: CNN
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34577
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/cnbc.png",MY: CNBC
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34581
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/bloombergtv.png",MY: BLOOMBERG TV
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34582
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/discovery.png",MY: DISCOVERY CHANEL
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34586
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/history.png",MY: HISTORY
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34588
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/animalplanet.png",MY: ANIMAL PLANET
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34589
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/ASTROCERIA.png",MY: ASTRO CERIA
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34590
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/nickelodeon.png",MY: NICKELODEON
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34595
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/nickjr.png",MY: NICK JR
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34596
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/axn.png",MY: AXN
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34597
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/AFN.png",MY: AFN
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34602
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/comedycentral.png",MY: COMEDY CENTRAL
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34606
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/mtv.png",MY: MTV
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34607
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/astroarena.png",MY: ASTRO ARENA
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34608
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/wwenetwork.png",MY: WWE
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34612
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/golfchannel.png",MY: GOLF CHANNEL
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34613
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/astrocricket.png",MY: ASTRO CRICKET
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34615
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/aniplus.png",MY: ANIPLUS
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34616
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/tv.png",MY: TV 9
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34620
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/ntv.png",MY: NTV7
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34621
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/bbclifestyle.png",MY: BBC LIFESTYLE
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34623
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/cinemaworldasia.png",MY: CINEMA WORLD
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34625
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/ASTRORANIA.jpeg",MY: ASTRO RANIA
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34627
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/ASTROAURA.jpeg",MY: ASTRO AURA
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34628
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/france24.png",MY: FRANCE 24
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34640
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/phoenix.png",MY: PHOENIX
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34641
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/beinsports.png",MY: BEIN SPORTS 2
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34648
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/astroarena.png",MY: ASTRO ARENA 2
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34649
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/Viet.png",MY: Viet
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34654
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/TVBSNews.png",MY: TVBS News
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34659
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/TVBE-NEWS.jpeg",MY: TVB E-NEWS
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34660
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/ASTROStarVijay.png",MY: STAR VIJAY
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34662
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/SPOTV2.png",MY: SPOTV2
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34663
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/natgeo.png",MY: NAT GEO ASIA
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34667
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/makkaltv.png",MY: Makkal TV
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34668
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/kplus.png",MY: K PLUS
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34669
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/colorstamil.png",MY: COLORS TAMIL
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34672
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/celestialmovies.png",MY: CELESTIAL MOVIES
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34674
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/bbcworldnews.png",MY: BBC World News
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34675
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/ASTROStarVijay.png",MY: ASTRO Star Vijay
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34678
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/ASTROFRANCE.png",MY: ASTRO FRANCE24
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34679
+#EXTINF:-1 group-title="MALAYSIA VIP" tvg-logo="https://docdog.top/logo/countries/malaysia/aljazeera.png",MY: ALJAZEERA
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34680
+#EXTINF:-1 group-title="PHILIPPINES VIP" tvg-logo="https://docdog.top/logo/countries/philippines/hitsmovies.png",PH: HITS MOVIES VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34705
+#EXTINF:-1 group-title="PHILIPPINES VIP" tvg-logo="https://docdog.top/logo/countries/philippines/discoveryasia.png",PH: DISCOVERY ASIA VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34712
+#EXTINF:-1 group-title="PHILIPPINES VIP" tvg-logo="https://docdog.top/logo/countries/philippines/cinema1.png",PH: CINEMA ONE VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34717
+#EXTINF:-1 group-title="PHILIPPINES VIP" tvg-logo="https://docdog.top/logo/countries/philippines/nhkworldtv.png",PH: NHK WORLD VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34726
+#EXTINF:-1 group-title="PHILIPPINES VIP" tvg-logo="https://docdog.top/logo/countries/philippines//boomberg.png",PH: BLOOMBERG VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34730
+#EXTINF:-1 group-title="PHILIPPINES VIP" tvg-logo="https://docdog.top/logo/countries/philippines//gmapinoy.png",PH: GMA PINOY VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34739
+#EXTINF:-1 group-title="PHILIPPINES VIP" tvg-logo="https://docdog.top/logo/countries/philippines/tfc.png",PH: TFC VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34743
+#EXTINF:-1 group-title="PHILIPPINES VIP" tvg-logo="https://docdog.top/logo/countries/philippines/hits.png",PH: HITS VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34745
+#EXTINF:-1 group-title="PHILIPPINES VIP" tvg-logo="https://docdog.top/logo/countries/philippines/historychannel.png",PH: HISTORY VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34747
+#EXTINF:-1 group-title="PHILIPPINES VIP" tvg-logo="https://docdog.top/logo/countries/philippines/gmanews.png",PH: GMA NEWS VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34749
+#EXTINF:-1 group-title="PHILIPPINES VIP" tvg-logo="https://docdog.top/logo/countries/philippines/foodnetwork.png",PH: FOOD NETWORK VIP
+http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34750
+
 
 #EXTINF:-1 tvg-id="" tvg-name="ID: AFN/Asian Food Network" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/125d62efd4ca9cc3e87364fa41cf6536.png" group-title="Indonesia",ID: AFN/Asian Food Network
 http://013tv.com:8080/F24657/f44540b5/298503
