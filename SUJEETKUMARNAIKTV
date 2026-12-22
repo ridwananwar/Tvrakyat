@@ -1,1 +1,41 @@
-
+#EXTM3U
+#EXTINF:-1 group-title="Vietnam" ,VN SBTN (A)
+http://tvmate.icu:8080/w53Cb1/509470/121034
+#EXTINF:-1 group-title="Vietnam" ,VN VIE TV (A)
+http://tvmate.icu:8080/w53Cb1/509470/121035
+#EXTINF:-1 group-title="Vietnam" ,VN Vietface TV (A)
+http://tvmate.icu:8080/w53Cb1/509470/121036
+#EXTINF:-1 group-title="Vietnam" ,VN VTV9 HD
+http://tvmate.icu:8080/w53Cb1/509470/121041
+#EXTINF:-1 group-title="Vietnam" ,VN HTV1 HD
+http://tvmate.icu:8080/w53Cb1/509470/121042
+#EXTINF:-1 group-title="Vietnam" ,VN HTV2 HD
+http://tvmate.icu:8080/w53Cb1/509470/121043
+#EXTINF:-1 group-title="Vietnam" ,VN HTV3 HD
+http://tvmate.icu:8080/w53Cb1/509470/121044
+#EXTINF:-1 group-title="Vietnam" ,VN HTV4 HD
+http://tvmate.icu:8080/w53Cb1/509470/121045
+#EXTINF:-1 group-title="Vietnam" ,VN HTVC PHU NU
+http://tvmate.icu:8080/w53Cb1/509470/121046
+#EXTINF:-1 group-title="Vietnam" ,VN DA NANG 1 HD
+http://tvmate.icu:8080/w53Cb1/509470/121048
+#EXTINF:-1 group-title="PHILIPPINES" ,(PH) GMA News TV (D)
+http://tvmate.icu:8080/w53Cb1/509470/101774
+#EXTINF:-1 group-title="PHILIPPINES" ,PH TFC (X)
+http://tvmate.icu:8080/w53Cb1/509470/101823
+#EXTINF:-1 group-title="PHILIPPINES" ,PH TV5 (C)
+http://tvmate.icu:8080/w53Cb1/509470/101824
+#EXTINF:-1 group-title="PHILIPPINES" ,PH GMA Life TV (X)
+http://tvmate.icu:8080/w53Cb1/509470/101825
+#EXTINF:-1 group-title="PHILIPPINES" ,PH GMA Pinoy TV (X)
+http://tvmate.icu:8080/w53Cb1/509470/101826
+#EXTINF:-1 group-title="PHILIPPINES" ,PH UAAP Varsity CH (C)
+http://tvmate.icu:8080/w53Cb1/509470/320454
+#EXTINF:-1 group-title="PHILIPPINES" ,PH One news HD (C)
+http://tvmate.icu:8080/w53Cb1/509470/328488
+#EXTINF:-1 group-title="PHILIPPINES" ,PH NBA TV Philipnes (C)
+http://tvmate.icu:8080/w53Cb1/509470/328489
+#EXTINF:-1 group-title="PHILIPPINES" ,PH PBA RUSH (C)
+http://tvmate.icu:8080/w53Cb1/509470/328490
+#EXTINF:-1 group-title="PHILIPPINES" ,PH PTV 4 (C)
+http://tvmate.icu:8080/w53Cb1/509470/328491
